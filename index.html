@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ulli Akanksha — Full Stack Developer Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Your CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="akphoto1.jpeg" alt="Akanksha">
+      <h1>Ulli Akanksha</h1>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Hi, I'm <span style="color:var(--accent2)">Ulli Akanksha</span></h2>
+      <p>An enthusiastic <b>Information Technology</b> student passionate about becoming a professional <b>Full Stack Developer</b>. I enjoy building modern, efficient, and beautiful web applications using Java, Python, SQL, and JavaScript. I believe in collaboration, innovation, and continuous learning.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn"><i class="fa fa-code"></i> View Projects</a>
+        <a href="#contact" class="btn-outline"><i class="fa fa-envelope"></i> Contact Me</a>
+      </div>
+      <div class="social-icons" style="margin-top:20px">
+        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" title="Resume"><i class="fa fa-file"></i></a>
+      </div>
+    </div>
+    <img src="akphoto.jpeg" alt="Profile">
+  </section>
+
+  <section id="about" class="about">
+    <h3>About Me</h3>
+    <p>I’m currently pursuing my degree in <b>Information Technology</b> and learning <b>Full Stack Web Development</b>. I’m experienced in programming languages like Java and Python, and comfortable with SQL for database management. I love transforming ideas into real-world projects that make a difference. My goal is to join a dynamic company where I can learn, grow, and contribute as a developer.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h3>Skills</h3>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4><i class="fa fa-laptop-code"></i> Technical Skills</h4>
+        <div class="skill-list">
+          <div class="skill-item"><i class="fab fa-java"></i> Java</div>
+          <div class="skill-item"><i class="fab fa-python"></i> Python</div>
+          <div class="skill-item"><i class="fa fa-database"></i> SQL</div>
+          <div class="skill-item"><i class="fab fa-html5"></i> HTML</div>
+          <div class="skill-item"><i class="fab fa-css3-alt"></i> CSS</div>
+          <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="skill-item"><i class="fab fa-js"></i> React.js</div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h4><i class="fa fa-users"></i> Soft Skills</h4>
+        <div class="skill-list">
+          <div class="skill-item"><img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="communication"> Communication</div>
+          <div class="skill-item"><img src="https://cdn-icons-png.flaticon.com/512/2760/2760334.png" alt="teamwork"> Teamwork</div>
+          <div class="skill-item"><img src="https://cdn-icons-png.flaticon.com/512/4333/4333609.png" alt="leadership"> Leadership</div>
+          <div class="skill-item"><img src="https://cdn-icons-png.flaticon.com/512/1067/1067566.png" alt="problem-solving"> Problem Solving</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Projects</h3>
+    <div class="projects-grid">
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop" alt="Portfolio">
+        <div>
+          <h4>Portfolio Website</h4>
+          <p>A personal portfolio showcasing my work, skills, and contact info with a modern design using HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="socialmedia.png" alt="Social Media Aggregator">
+        <div>
+          <h4>Social Media Aggregator</h4>
+          <p>Implemented API integration, data visualization, and a responsive interface using Python (Flask), MySQL, and JavaScript to provide users with a unified view of social media insights.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="eduquiz.png" alt="EduQuiz">
+        <div>
+          <h4>EduQuiZ</h4>
+          <p>EduQuiz Web Application that allows students to take quizzes, view scores, and track progress across various subjects in an interactive and user-friendly interface.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact</h3>
+    <div class="contact">
+      <form onsubmit="return sendMail(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit"><i class="fa fa-paper-plane"></i> Send Message</button>
+      </form>
+      <div>
+        <h4>Let's Connect</h4>
+        <p>Email: <a href="mailto:ulliakanksha@gmail.com" style="color:var(--accent2)">ulliakanksha@gmail.com</a></p>
+        <div class="social-icons">
+          <a id="githubLink" href="#">GitHub</a>
+<a id="linkedinLink" href="#">LinkedIn</a>
+<a id="resumeLink" href="#">Resume</a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ulli Akanksha — Designed & Developed by Ulli Akanksha</p>
+  </footer>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
